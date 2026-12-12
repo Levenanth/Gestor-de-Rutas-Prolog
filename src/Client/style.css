@@ -1,0 +1,61 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f4f6f9;
+  color: #1d3557;
+}
+
+.panel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+  background: #ffffff;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid #dce1e7;
+  margin-bottom: 16px;
+}
+
+select,
+button {
+  padding: 6px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #bcc6d1;
+}
+
+button {
+  background-color: #1d3557;
+  color: #ffffff;
+  border-color: #1d3557;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2b4c7e;
+}
+
+.info-texto {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.contenedor-mapa {
+  display: flex;
+  justify-content: flex-start;
+}
+
+canvas {
+  border: 1px solid #333333;
+  background-color: #fafafa;
+  border-radius: 6px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa Esquemático - Prolog + JS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="panel">
+    <label for="criterio">
+      Criterio:
+      <select id="criterio">
+        <option value="costo">Menor Costo</option>
+        <option value="tiempo">Menor Tiempo</option>
+      </select>
+    </label>
+
+    <button id="btn-calcular" type="button">Calcular Ruta</button>
+    <span id="info" class="info-texto"></span>
+  </header>
+
+
+    <header class="panel">
+    <label for="seleccion"> Punto A (Origen): </label>
+    <input id="origen" list="lista-nodos" placeholder="Escribe o elige un nodo..." autocomplete="off" />
+
+    <label for="seleccion"> Punto B (Origen): </label>
+    <input id="destino" list="lista-nodos" placeholder="Escribe o elige un nodo..." autocomplete="off" />
+
+    <datalist id="lista-nodos">
+      <option value="a">Nodo A</option>
+      <option value="b">Nodo B</option>
+      <option value="c">Nodo C</option>
+      <option value="d">Nodo D</option>
+      <option value="e">Nodo E</option>
+      <option value="f">Nodo F</option>
+      <option value="g">Nodo G</option>
+      <option value="h">Nodo H</option>
+      <option value="i">Nodo I</option>
+      <option value="j">Nodo J</option>
+      <option value="k">Nodo K</option>
+      <option value="l">Nodo L</option>
+      <option value="m">Nodo M</option>
+      <option value="sh">Nodo SH</option>
+      <option value="o">Nodo O</option>
+      <option value="r">Nodo R</option>
+      <option value="n">Nodo N</option>
+      <option value="s">Nodo S</option>
+      <option value="ll">Nodo LL</option>
+      <option value="q">Nodo Q</option>
+      <option value="p">Nodo P</option>
+      <option value="t">Nodo T</option>
+      <option value="u">Nodo U</option>
+      <option value="v">Nodo V</option>
+      <option value="x">Nodo X</option>
+      <option value="y">Nodo Y</option>
+      <option value="z">Nodo Z</option>
+      <option value="al">Nodo AL</option>
+      <option value="be">Nodo BE</option>
+      <option value="w">Nodo W</option>
+      <option value="ch">Nodo CH</option>
+      <option value="et">Nodo ET</option>
+      <option value="si">Nodo SI</option>
+      <option value="rh">Nodo RH</option>
+      <option value="de">Nodo DE</option>
+    </datalist>
+  </header>
+
+  <main class="contenedor-mapa">
+    <canvas id="lienzo" width="900" height="500"></canvas>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
