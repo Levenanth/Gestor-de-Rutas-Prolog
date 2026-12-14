@@ -18,7 +18,6 @@ Aplicación cliente-servidor para calcular y visualizar rutas óptimas en una re
 Prolog Project/
 ├── src/
 │   ├── Server/
-│   │   ├── main.pl        # Servidor HTTP, CORS, tramos_a_dicts/2 y endpoint /ruta
 │   │   ├── dijkstra.pl    # Algoritmo de búsqueda de ruta óptima
 │   │   ├── graph.pl       # Nodos y conexiones del grafo multimodal
 │   │   └── reglas.pl      # Reglas de peso según criterio (costo / tiempo)
@@ -26,6 +25,7 @@ Prolog Project/
 │       ├── index.html     # Interfaz de selección y <canvas>
 │       ├── styles.css     # Estilos de la aplicación
 │       └── app.js         # Consultas fetch y renderizado del mapa
+├── main.pl                # Servidor HTTP, CORS, tramos_a_dicts/2 y endpoint /ruta
 └── README.md
 ```
 
@@ -42,7 +42,7 @@ swipl main.pl
 ```
 
 ```prolog
-?- iniciar_servidor(8080).
+?- iniciar_servidor.
 ```
 
 ### 2. Frontend (Navegador)
